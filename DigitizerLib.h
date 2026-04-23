@@ -119,7 +119,7 @@ DGTZ_LIB int getAvgMinValue(int numSamples);
 
 DGTZ_LIB int getAvgMaxValue(int numSamples);
 
-DGTZ_LIB void getWaveform(int* waveform, int channel, int baseline_numPoints);
+DGTZ_LIB int getWaveform(int* waveform, int channel, int baseline_numPoints);
 
 
 #endif
