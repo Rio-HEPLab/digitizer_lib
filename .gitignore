@@ -1,0 +1,12 @@
+# Binários gerados pelo build.bat
+*.dll
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.exp
+
+# Temporários
+*.log
+*.tmp
